@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33829.357
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpClicker", "CSharpClicker\CSharpClicker.csproj", "{11422D07-3E9C-485C-B38E-2FB88D7F1343}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{11422D07-3E9C-485C-B38E-2FB88D7F1343}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11422D07-3E9C-485C-B38E-2FB88D7F1343}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11422D07-3E9C-485C-B38E-2FB88D7F1343}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11422D07-3E9C-485C-B38E-2FB88D7F1343}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {465F402F-095B-4E80-A535-2A24B360F315}
+	EndGlobalSection
+EndGlobal
